@@ -1,0 +1,1 @@
+        func documentCameraViewController(_ controller: VNDocumentCameraViewController, didFailWithError error: Error) {
